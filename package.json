@@ -1,0 +1,33 @@
+{
+  "name": "insomnia-plugin-macappindex",
+  "version": "1.0.0",
+  "description": "Search native macOS apps, Apple Silicon compatibility, and Mac software alternatives on Mac App Index directly from Insomnia.",
+  "main": "main.js",
+  "license": "MIT",
+  "homepage": "https://macappindex.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nyyhao/insomnia-plugin-macappindex.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nyyhao/insomnia-plugin-macappindex/issues"
+  },
+  "author": {
+    "name": "Mac App Index",
+    "email": "hello@macappindex.com",
+    "url": "https://macappindex.com"
+  },
+  "keywords": [
+    "insomnia",
+    "insomnia-plugin",
+    "macos",
+    "mac-apps",
+    "apple-silicon",
+    "macappindex"
+  ],
+  "insomnia": {
+    "name": "macappindex",
+    "displayName": "Mac App Index",
+    "description": "Generate Mac App Index catalog URLs, app lookup links, and alternative search queries inside Insomnia."
+  }
+}
